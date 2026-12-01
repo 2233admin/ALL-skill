@@ -14529,7 +14529,7 @@ MIT License
 <!-- clawhub-sync-start -->
 ## ClawHub (Skill Registry)
 
-Latest commit: `3ddfa3d`
+Latest commit: `f220a2a`
 
 ### Packages
 
